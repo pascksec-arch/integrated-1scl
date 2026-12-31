@@ -1,0 +1,51 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "android": "2.2091",
+        "win": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
+    },
+    "version": "v1.0.0",
+    "id": "kulyu.integrated_1scl",
+    "name": "Integrated 1SCL",
+    "developer": "kulyu",
+    "description": "Simple 1 Second Challenge List integration. Fork of Integrated Demonlist by hiimjasmine00.",
+    "resources": {
+        "files": [
+            "resources/*.frag",
+            "resources/*.vert"
+        ],
+        "sprites": [
+            "resources/*.png"
+        ]
+    },
+    "settings": {
+        "enable-rank": {
+            "name": "Enable 1SCL Ranking Text",
+            "description": "Whether or not to display the 1 Second Challenge List ranking text on level cells.",
+            "type": "bool",
+            "default": true
+        },
+        "include-legacy": {
+            "name": "Include Legacy List",
+            "description": "Whether to also include legacy 1SCL levels after the main list.",
+            "type": "bool",
+            "default": true
+        }
+    },
+    "dependencies": {
+        "geode.node-ids": ">=v1.9.0"
+    },
+    "links": {
+        "community": "https://discord.gg/QVKmbvBXA7",
+        "source": "https://github.com/hiimjasmine00/IntegratedDemonlist"
+    },
+    "tags": [
+        "content",
+        "enhancement",
+        "interface",
+        "online",
+        "utility"
+    ]
+}
